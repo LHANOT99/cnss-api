@@ -14,6 +14,9 @@ const app = express();
 
 // Middleware
 app.use(express.json());
+const assureRoutes = require('./routes/assures');
+
+app.use('/api/assures', assureRoutes);
 
 // Health route (Objectif 01)
 app.get('/api/health', (req, res) => {
